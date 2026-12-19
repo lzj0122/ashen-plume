@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#081019">
+<title>烬羽 · Ashen Plume</title>
+<link rel="icon" href="assets/title.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="world"></canvas>
+  <div id="shade"></div>
+  <div id="hud" hidden>
+    <div id="labels"></div>
+    <div id="player">
+      <button class="sigil" data-do="gear" aria-label="角色装备"><i data-icon="feather"></i><b id="level"></b></button>
+      <div class="bars">
+        <div class="playerName">翎 · 守烬人 <span id="hpValue"></span></div>
+        <div class="meter health"><b></b></div>
+        <div class="meter stamina"><b></b></div>
+        <div class="meter mana"><b></b></div>
+      </div>
+    </div>
+    <div id="mission"><div id="chapter"></div><span id="objective"></span></div>
+    <div id="hudTools"><button class="circle" data-do="gear" aria-label="角色装备"><i data-icon="shield"></i></button><button class="circle" data-do="pause" aria-label="暂停"><i data-icon="pause"></i></button></div>
+    <div id="boss" hidden><div id="bossName"></div><div class="meter"><b></b></div></div>
+    <div id="ringHUD"><div id="direction"></div></div>
+    <div id="intro"></div>
+    <div id="notice"></div>
+    <div id="actions"></div>
+    <div id="guide"></div>
+    <div id="walk"><div id="stick"></div></div>
+    <button id="portalHint" data-do="portal" hidden></button>
+  </div>
+  <div id="injury"></div>
+  <div id="home">
+    <div id="cover"></div>
+    <canvas id="motes"></canvas>
+    <div id="homeTools">
+      <button class="circle" data-do="sound" aria-label="声音"></button>
+      <button class="circle" data-do="screen" aria-label="全屏切换"><i data-icon="screen"></i></button>
+    </div>
+    <main>
+      <h1><img src="assets/title.svg" alt="烬羽"></h1>
+      <div class="subtitle"><span></span>ASHEN PLUME<span></span></div>
+      <nav id="menu"></nav>
+    </main>
+    <div id="homeFoot"><span><kbd>↑</kbd> <kbd>↓</kbd> 选择</span><span><kbd>Enter</kbd> 确认</span></div>
+    <div id="version">V 1.0.0</div>
+  </div>
+  <div id="modal" role="dialog" aria-modal="true" hidden><section></section></div>
+  <div id="toast"></div>
+</div>
+<script src="assets/three.min.js"></script>
+<script src="stage.js"></script>
+<script src="actors.js"></script>
+<script src="game.js"></script>
+<script src="interface.js"></script>
+</body>
+</html>
